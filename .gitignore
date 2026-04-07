@@ -1,0 +1,21 @@
+# Archivos temporales
+*.tmp
+*.log
+*.cache
+
+# Configuraciones locales
+*.local
+.env
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Editor backups
+*~
+*.swp
+*.swo
+
+# Archivos de sesión PHP
+sessions/*
+!sessions/.gitkeep
