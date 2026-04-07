@@ -2,7 +2,7 @@
 
 ## 📋 Descripción del Proyecto
 
-Sistema web desarrollado como proyecto final para la materia **Tecnología Web II** (8vo Semestre) de la Universidad Privada Domingo Savio (UPDS).
+Sistema web desarrollado como proyecto final para la materia **Tecnología Web II**  de la Universidad Privada Domingo Savio (UPDS).
 
 La aplicación permite a los usuarios registrarse, autenticarse y gestionar su lista personal de vehículos (marca, modelo, año) con soporte **multilingüe** (Español/Inglés).
 
