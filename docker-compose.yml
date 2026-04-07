@@ -1,0 +1,11 @@
+services:
+  web:
+    build: .
+    ports:
+      - "8081:80"
+    volumes:
+      - ./html:/var/www/html
+    environment:
+      - MYSQL_HOST=172.25.0.207
+      - MYSQL_ROOT_PASSWORD=churqui123
+    restart: always
